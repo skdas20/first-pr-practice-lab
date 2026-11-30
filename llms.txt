@@ -1,0 +1,8 @@
+# First PR Practice Lab
+
+> Practice reproducing a bug, reading test output, and making a small patch before opening your first pull request.
+
+- [Live demo](https://skdas20.github.io/first-pr-practice-lab/)
+- [Source and quick start](https://github.com/skdas20/first-pr-practice-lab)
+
+No account is needed. MIT licensed. Build and test with Node.js 24.

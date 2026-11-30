@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Reproduce a small bug, fix two lines, and use the test results to write a pull request."><title>First PR Practice Lab</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script>
+</head><body><main><header><p class="eyebrow">Guided debugging exercise</p><h1>Make your first patch.</h1><p>Reproduce a small bug, fix two lines, and use the test results to write a pull request.</p></header>
+<div class="grid">
+<section class="panel editor">
+<h2>The issue</h2><p>A packing list reports the wrong number of items when there are blank entries. The last item can also disappear.</p>
+<p>Run the tests before changing the code. Use the controls below to edit this exercise.</p>
+<label for="loop">Loop boundary</label><select id="loop"><option value="exclusive">Stop before the last entry</option><option value="inclusive">Include the last entry</option></select>
+<label for="blanks">Blank entry handling</label><select id="blanks"><option value="count">Count every entry</option><option value="skip">Skip blank entries</option></select>
+<div class="actions"><button id="run">Run tests</button><button id="reset" class="secondary">Reset patch</button></div>
+</section>
+<section class="panel"><h2>Patch and checks</h2><pre id="code"></pre>
+<p id="summary" aria-live="polite">Run tests to see results.</p><ul id="results"></ul>
+<h2>Prepare your PR</h2><p>Explain the original failure, why the boundary matters, and what you verified.</p><button id="export" disabled>Download PR notes</button></section>
+</div><p id="status" role="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/first-pr-practice-lab">Built with first-pr-practice-lab by skdas20</a></footer>
+</main></body></html>
